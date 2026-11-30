@@ -17,3 +17,6 @@ Route::delete('/admin/rooms/{room}', [HotelController::class, 'deleteRoom'])->na
 Route::patch('/admin/rooms/{room}/status', [HotelController::class, 'roomStatus'])->name('admin.rooms.status');
 Route::patch('/admin/bookings/{booking}/status', [HotelController::class, 'bookingStatus'])->name('admin.bookings.status');
 Route::get('/admin/export', [HotelController::class, 'export'])->name('admin.export');
+
+// Standalone XAUUSD signal workspace; it does not place or manage trades.
+Route::view('/trading', 'trading')->name('trading');
